@@ -10,9 +10,13 @@ This repository preserves the complete contents of the published
 `PUBLICATION.md` is the only added file. Paths inside the VSIX are preserved.
 The extension license and notices are included in `extension/`.
 
+## Language support
+
+The static TextMate grammar follows Topaz 5.21-era syntax. Language-server features depend on the installed toolchain and its `topaz lsp` implementation; this mirror does not bundle a compiler or establish Topaz 6.0 compatibility.
+
 ## Links
 
-- [Topaz documentation](https://topaz.ooo/en/docs)
+- [Topaz 5.21 documentation](https://topaz.ooo/v5.21/en/docs)
 - [Topaz source](https://github.com/studiohaze/topaz)
 - [Topaz on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=studiohaze.topaz)
 - [Topaz on Open VSX](https://open-vsx.org/extension/studiohaze/topaz)
